@@ -1,0 +1,40 @@
+.main {
+      width: 500px;
+      height: 400px;
+      background: #4A4949BF;
+      position: relative;
+      top: 120px;
+      left: 320px;
+      color: black;
+      padding: 20px;
+      border: 2px solid green;
+      justify-items: center;
+    }
+.input {
+      margin: 5px 0 20px 0;
+      padding: 10px;
+      width: 50%;
+      border-radius: 8px;
+      border: 1px solid #111010;
+    }
+.button {
+      margin: 10px;
+      padding: 10px 20px;
+      border-radius: 8px;
+      background: .4A4949BF;
+      border-color: black;
+      color: black;
+      cursor: pointer;
+      border: 1px solid #111111,
+    }
+    .link{
+      position: absolute;
+      left: 670px;
+      top:460px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .link Link{
+      background-color: #fff;
+      color: #111010;
+    }
